@@ -5,7 +5,7 @@
   <a href="#"><img src="https://img.shields.io/badge/GitHub%20Official%20Developer-30363D?logo=devdotto&logoColor=FFD700" alt="Micro Recognised Developer" /></a>
   <img src="https://img.shields.io/badge/Profile_Views-14,000+-green" alt="Profile Views" />
   <img src="https://img.shields.io/badge/Profile_Contributions-500+-blue" alt="Profile Contributions" />
-  <img src="https://img.shields.io/badge/Last_Updated-12/9/26_10:22PM-silver" alt="Last Updated" />
+  <img src="https://img.shields.io/badge/Last_Updated-12/11/26_9:10PM-silver" alt="Last Updated" />
 </p>
 
 ![Header](./banner.png)
@@ -41,6 +41,36 @@
       <td align="center"><code>web.core</code></td>
       <td align="center"><code>244 ms</code></td>
       <td align="center"><a href="https://isqrvg7.z13.web.core.windows.net">Launch</a></td>
+    </tr>
+    <tr>
+      <td><b>Interstellar</b></td>
+      <td align="center"><code>web.core</code></td>
+      <td align="center"><code>240 ms</code></td>
+      <td align="center"><a href="https://iscka2.z13.web.core.windows.net/">Launch</a></td>
+    </tr>
+    <tr>
+      <td><b>Interstellar</b></td>
+      <td align="center"><code>web.core</code></td>
+      <td align="center"><code>239 ms</code></td>
+      <td align="center"><a href="https://isf78r.z13.web.core.windows.net/">Launch</a></td>
+    </tr>
+    <tr>
+      <td><b>Lunar</b></td>
+      <td align="center"><code>web.core</code></td>
+      <td align="center"><code>93 ms</code></td>
+      <td align="center"><a href="https://utcm.z13.web.core.windows.net/">Launch</a></td>
+    </tr>
+    <tr>
+      <td><b>Lunar</b></td>
+      <td align="center"><code>web.core</code></td>
+      <td align="center"><code>89 ms</code></td>
+      <td align="center"><a href="https://haq9.z21.web.core.windows.net/">Launch</a></td>
+    </tr>
+    <tr>
+      <td><b>Lunar</b></td>
+      <td align="center"><code>web.core</code></td>
+      <td align="center"><code>91 ms</code></td>
+      <td align="center"><a href="https://gw1q.z9.web.core.windows.net/">Launch</a></td>
     </tr>
   </tbody>
 </table>
