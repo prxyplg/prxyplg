@@ -44,12 +44,6 @@
       <td align="center"><code>244 ms</code></td>
       <td align="center"><a href="https://isqrvg7.z13.web.core.windows.net">Launch</a></td>
     </tr>
-    <tr>
-      <td><b>Interstellar</b></td>
-      <td align="center"><code>pineloft</code></td>
-      <td align="center"><code>240 ms</code></td>
-      <td align="center"><a href="https://pineloft.us-lax-4.linodeobjects.com">Launch</a></td>
-    </tr>
   </tbody>
 </table>
 
