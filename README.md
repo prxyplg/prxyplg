@@ -1,16 +1,14 @@
 <div align="center">
 
-![Header](./banner.png)
-
 <p>
   <a href="#"><img src="https://img.shields.io/badge/GitHub%20Official%20Sponsor-30363D?&logo=GitHub-Sponsors&logoColor=EA4AAA" alt="Github Official Sponsor" /></a>
   <a href="#"><img src="https://img.shields.io/badge/GitHub%20Official%20Developer-30363D?logo=devdotto&logoColor=FFD700" alt="Micro Recognised Developer" /></a>
   <img src="https://img.shields.io/badge/Profile_Views-14,000+-green" alt="Profile Views" />
   <img src="https://img.shields.io/badge/Profile_Contributions-500+-blue" alt="Profile Contributions" />
-</p>
-<p>
   <img src="https://img.shields.io/badge/Last_Updated-12/9/26_10:22PM-silver" alt="Last Updated" />
 </p>
+
+![Header](./banner.png)
 
 <hr />
 
