@@ -8,7 +8,9 @@
   <img src="https://img.shields.io/badge/Last_Updated-12/15/26_12:12PM-silver" alt="Last Updated" />
 </p>
 
-![Header](./banner.png)
+![Header](./banner.png)  
+
+![GitHub Profile Banner](./newBanner.svg)
 
 <hr />
 
