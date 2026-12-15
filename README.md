@@ -12,74 +12,7 @@
 
 <hr />
 
-<h3>🌐 Active Proxy Directory</h3>
-
-<table>
-  <thead>
-    <tr>
-      <th align="left">📛 Name</th>
-      <th align="center">🖥️ Host</th>
-      <th align="center">⚡ Latency</th>
-      <th align="center">🔗 Link</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>Interstellar</b></td>
-      <td align="center"><code>web.core</code></td>
-      <td align="center"><code>243 ms</code></td>
-      <td align="center"><a href="https://is5y.z13.web.core.windows.net">Launch</a></td>
-    </tr>
-    <tr>
-      <td><b>Interstellar</b></td>
-      <td align="center"><code>web.core</code></td>
-      <td align="center"><code>241 ms</code></td>
-      <td align="center"><a href="https://is51jb9.z13.web.core.windows.net">Launch</a></td>
-    </tr>
-    <tr>
-      <td><b>Interstellar</b></td>
-      <td align="center"><code>web.core</code></td>
-      <td align="center"><code>244 ms</code></td>
-      <td align="center"><a href="https://isqrvg7.z13.web.core.windows.net">Launch</a></td>
-    </tr>
-    <tr>
-      <td><b>Interstellar</b></td>
-      <td align="center"><code>web.core</code></td>
-      <td align="center"><code>240 ms</code></td>
-      <td align="center"><a href="https://iscka2.z13.web.core.windows.net/">Launch</a></td>
-    </tr>
-    <tr>
-      <td><b>Interstellar</b></td>
-      <td align="center"><code>web.core</code></td>
-      <td align="center"><code>239 ms</code></td>
-      <td align="center"><a href="https://isf78r.z13.web.core.windows.net/">Launch</a></td>
-    </tr>
-    <tr>
-      <td><b>Lunar</b></td>
-      <td align="center"><code>web.core</code></td>
-      <td align="center"><code>93 ms</code></td>
-      <td align="center"><a href="https://utcm.z13.web.core.windows.net/">Launch</a></td>
-    </tr>
-    <tr>
-      <td><b>Lunar</b></td>
-      <td align="center"><code>web.core</code></td>
-      <td align="center"><code>89 ms</code></td>
-      <td align="center"><a href="https://haq9.z21.web.core.windows.net/">Launch</a></td>
-    </tr>
-    <tr>
-      <td><b>Lunar</b></td>
-      <td align="center"><code>web.core</code></td>
-      <td align="center"><code>91 ms</code></td>
-      <td align="center"><a href="https://gw1q.z9.web.core.windows.net/">Launch</a></td>
-    </tr>
-    <tr>
-      <td><b>Lunar</b></td>
-      <td align="center"><code>web.core</code></td>
-      <td align="center"><code>92 ms</code></td>
-      <td align="center"><a href="https://nqe9.z19.web.core.windows.net/">Launch</a></td>
-    </tr>
-  </tbody>
-</table>
+FUCK VEIL NEW APP ---> [PROXYBIN](https://prxyplg.github.io/proxybin)
 
 </div>
 
